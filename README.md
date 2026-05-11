@@ -1,5 +1,32 @@
 # MicroGridInspector
 
+OpenCV kullanılarak geliştirilen, mikroskop görüntülerinden mozaik oluşturma ve referanslı/referanssız hata tespit sistemi.
+
+## Proje Özeti
+
+Bu proje, mikroskop altında görüntülenen yüzeylerin otomatik olarak incelenmesi amacıyla geliştirilmiştir.
+
+Sistem aşağıdaki temel işlemleri gerçekleştirmektedir:
+
+- Grid tabanlı mikroskop görüntülerinin alınması
+- Çok sayıda görüntünün birleştirilerek büyük bir mozaik görüntü oluşturulması
+- Kusur ve anomalilerin tespit edilmesi
+- Referans görüntü kullanarak veya referans görüntü olmadan inceleme yapılması
+
+Sistem, snake scan (yılan tarama) mantığıyla elde edilen çoklu mikroskop görüntülerini birleştirerek daha geniş bir inceleme alanı oluşturur.
+
+## Özellikler
+
+- Grid tabanlı görüntü toplama
+- Snake scan hareket mantığı
+- Otomatik mozaik oluşturma (stitching)
+- OpenCV tabanlı görüntü işleme
+- Referanslı ve referanssız hata tespiti
+- OCR ile hücre konumlandırma denemeleri
+- Manuel ve deneysel stitching yöntemleri
+
+# MicroGridInspector
+
 Microscope-based mosaic generation and reference-free defect detection system using OpenCV.
 
 ## Project Overview
@@ -13,8 +40,6 @@ This project was developed to inspect microscopic surfaces by:
 
 The system uses snake-scan image acquisition and image stitching techniques to create a larger inspection area from multiple microscope captures.
 
----
-
 ## Features
 
 - Grid-based image acquisition
@@ -25,7 +50,6 @@ The system uses snake-scan image acquisition and image stitching techniques to c
 - OCR experiments for tile localization
 - Manual and experimental stitching methods
 
----
 
 ## Technologies Used
 
