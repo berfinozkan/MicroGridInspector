@@ -24,8 +24,8 @@ Sistem, snake scan (yılan tarama) mantığıyla elde edilen çoklu mikroskop g�
 - Referanslı ve referanssız hata tespiti
 - OCR ile hücre konumlandırma denemeleri
 - Manuel ve deneysel stitching yöntemleri
-
-# MicroGridInspector
+- 
+## English Summary
 
 Microscope-based mosaic generation and reference-free defect detection system using OpenCV.
 
